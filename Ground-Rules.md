@@ -1,11 +1,15 @@
-
 # 목차
->[1. Docs](#docs)
->
->[2. Git](#git)
->
->[3. Code](#code)
 
+>- [1. Docs](#1-docs)
+>- [2. Git](#2-git)
+>   * [2.1 Template](#21-template)
+>     + [1. Issue Template](#1-issue-template)
+>     + [2. PR Template](#2-pr-template)
+>     + [3. Commit Template](#3-commit-template)
+>   * [2.2 Branch](#22-branch)
+>     + [Gitflow](#gitflow)
+>   * [2.3 git Project](#23-git-project)
+>- [3. Code](#3-code)
 ----
 # 1. Docs
 - 자유양식
