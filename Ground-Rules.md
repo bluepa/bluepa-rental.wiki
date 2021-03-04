@@ -1,10 +1,10 @@
 
 # 목차
->[1. Docs](#1.docs)
+>[1. Docs](#docs)
 >
->[2. Git](#2.git)
+>[2. Git](#git)
 >
->[3. Code](#3.-code)
+>[3. Code](#code)
 
 ----
 # 1. Docs
