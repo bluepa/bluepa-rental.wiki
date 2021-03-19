@@ -28,6 +28,7 @@
 <p>
 
 - [5차](https://github.com/bluepa/bluepa-rental/wiki/5%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
+- [6차](https://github.com/bluepa/bluepa-rental/wiki/6%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
 
 </p>
 </details>
